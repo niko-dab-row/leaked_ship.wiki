@@ -1,2 +1,2 @@
-Welcome to the leaked_ship wiki! This is repository with "data leak" or I should say Titanic dataset in the file extension of arff. Find the last person in the file.
+Welcome to the leaked_ship wiki! This is a repository with "data leak" or I should say Titanic dataset in the file extension of arff. Find the last person in the file.
 https://github.com/niko-dab-row/leaked_ship/blob/main/data/new_data/phpMYEkMl.arff
