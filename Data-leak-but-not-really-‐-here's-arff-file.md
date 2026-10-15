@@ -1,0 +1,1 @@
+Welcome to the leaked_ship wiki! This is repository with "data leak" or I should say Titanic dataset in the file extension of arff. Find the last person in the file.
